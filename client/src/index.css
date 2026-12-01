@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-900: #0b1f44;
+  --color-navy-800: #12295a;
+  --color-brand-600: #1f5fd8;
+  --color-brand-500: #2f73ea;
+  --color-danger-500: #e5383b;
+  --color-success-500: #22a15a;
+  --color-surface: #f4f7fc;
+}
+
+:root { color-scheme: light; }
+
+html, body { min-height: 100%; }
+
+body {
+  margin: 0;
+  background-color: var(--color-surface);
+  color: #1e293b;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* undo leftovers from the Vite template */
+#root {
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  border: 0;
+}
